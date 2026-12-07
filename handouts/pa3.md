@@ -144,8 +144,8 @@ letrec f = e1 in e2 --> let f = (fix (\f. e1)) in e2
 `0` encodes false and `1` encodes true. Use Python’s conditional for `if`, and Python’s comparisons for `<=` and `==`.
 
 ```
-if 0 then A else B --> A
-if 1 then A else B --> B
+if 0 then A else B --> B
+if 1 then A else B --> A
 ```
 
 Sample cases:
